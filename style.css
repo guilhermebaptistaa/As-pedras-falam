@@ -1,0 +1,101 @@
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    height: 98vh;
+    background-color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    
+    background-color: black;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1{
+    position: sticky;
+    top: 0px;
+   font-size: 2em;
+   font-variant: small-caps;
+}
+
+header> p{
+ color: white;
+   padding-top: 30px;
+   font-style: italic;
+ 
+}
+
+header a,footer a{
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+a:hover{
+    transition:2s;
+    background-color: white ;
+    color: black;
+}
+
+
+main{
+max-width: 800px;  
+min-width: 0px;  
+margin: auto;
+}
+main p{
+    font-size: 1.5em;
+    padding: 20px;
+    line-height: 1.2em;
+}
+
+section{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+section.image>p{
+    border-top-left-radius: 2.5em;
+    border-bottom-right-radius: 2.5em;
+    font-style: oblique;
+    background-color: rgba(0, 0, 0, 0.596);
+    color: white;
+    display: inline-block;
+}
+
+section#image1{
+    background-image: url("imagens/background001.jpg");
+    
+}
+
+section#image2{
+    background-image: url("imagens/background002.jpg");
+}
+section.image{
+    background-color: rgba(0, 0, 0, 0.445);
+
+}
+section.branca{
+    background-color: white;
+}
+
+footer{
+    text-align: center;
+    color: white;
+    background-color:rgb(41, 38, 38);
+}
+ol{
+    columns: 2;
+    
+}
